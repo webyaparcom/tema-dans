@@ -1489,7 +1489,14 @@
         "bgcolor": "var(--mx-site-bg, #f4f1ea)",
         "color": "var(--mx-site-text, #111111)",
         "duyuru": "",
-        "duyuru_url": ""
+        "duyuru_url": "",
+        "stil": "cta-butonlu",
+        "logo_acik": "logo-acik.svg",
+        "cta": {
+          "tr": "Deneme dersi",
+          "en": "Trial class",
+          "ar": "حصة تجريبية"
+        }
       },
       "data": [],
       "veri": {
@@ -1739,8 +1746,8 @@
       "name": "Değer Köşe Çerçeve — teknik köşe imleçli hücreler",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-text, #111318)",
-        "accent": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 55%, var(--mx-site-bg, #ffffff))",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
+        "accent": "var(--mx-site-primary, #2563eb)",
         "titlecolor": "var(--mx-site-text, #1b1b1b)",
         "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
         "cardbg": "var(--mx-site-surface, #ffffff)",
@@ -2112,7 +2119,7 @@
       "name": "Yorum Mektup — çizgili kâğıtta imzalı teşekkür mektupları",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "accentText": "var(--mx-site-primary-contrast, #ffffff)",
         "linecolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
@@ -2445,7 +2452,7 @@
       "name": "SSS Çip Filtre — konu çipleriyle tek grup",
       "desing": {
         "max": "900px",
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "accentText": "var(--mx-site-primary-contrast, #ffffff)",
         "linecolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
@@ -2885,7 +2892,7 @@
       "local": "body",
       "desing": {
         "img": "spor-ders-salonu.webp",
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "stil": "cerceve-ofset",
         "name": {
           "tr": "Nota Dans",
@@ -3135,7 +3142,11 @@
       "desing": {
         "max": "1200px",
         "bgcolor": "var(--mx-site-surface, #f6f7f9)",
-        "text": "var(--mx-site-text, #111318)",
+        "text": {
+          "tr": "Deneme dersi için formu doldurun; iki iş günü içinde dönüş yaparız. Bu demo sitede veri saklanmaz.",
+          "en": "Fill in the form for a trial class; we reply within two business days. No data is stored on this demo site.",
+          "ar": "املأ النموذج لحجز حصة تجريبية؛ نردّ خلال يومي عمل. لا تُحفظ أي بيانات في هذا الموقع التجريبي."
+        },
         "btn1Url": "teklif-al",
         "btn2Url": "hizmetler",
         "number": "903420200101",
